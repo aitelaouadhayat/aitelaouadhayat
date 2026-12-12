@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="profile-banner.gif" width="100%" alt="Hayat's profile banner">
-</p>
-
 ## Hi there 👋
 
 <!--
