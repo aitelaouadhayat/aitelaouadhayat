@@ -59,14 +59,15 @@ class Hayat:
 
 ---
 
-## 📊 GitHub stats
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=aitelaouadhayat&show_icons=true&hide_border=true&bg_color=FFF8FB&title_color=8E7CC3&icon_color=F4A6C0&text_color=5B4B6B&ring_color=C9B6E4" alt="stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aitelaouadhayat&layout=compact&hide_border=true&bg_color=FFF8FB&title_color=8E7CC3&text_color=5B4B6B" alt="top languages" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=aitelaouadhayat&show_icons=true&hide_border=true&bg_color=FFF8FB&title_color=8E7CC3&text_color=5B4B6B&icon_color=F4A6C0&ring_color=C9B6E4&custom_title=Hayat%27s+GitHub+Stats" alt="stats" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=aitelaouadhayat&hide_border=true&background=FFF8FB&ring=C9B6E4&fire=F4A6C0&currStreakLabel=8E7CC3&sideLabels=5B4B6B&currStreakNum=5B4B6B&sideNums=5B4B6B&dates=9A8BB0" alt="streak" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=aitelaouadhayat&hide_border=true&background=FFF8FB&ring=C9B6E4&fire=F4A6C0&currStreakLabel=8E7CC3&sideLabels=5B4B6B&currStreakNum=5B4B6B&sideNums=5B4B6B&dates=9A8BB0&stroke=E8D5F0" alt="streak" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aitelaouadhayat&layout=compact&langs_count=8&hide_border=true&bg_color=FFF8FB&title_color=8E7CC3&text_color=5B4B6B&custom_title=Most+Used+Languages" alt="top languages" />
 
 </div>
 
