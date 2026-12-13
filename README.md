@@ -73,8 +73,8 @@ class Hayat:
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=aitelaouadhayat&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=00D1FF&text_color=FFFFFF&custom_title=Most+Used+Languages">
-  <img width="52%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aitelaouadhayat&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=0097B2&text_color=24292F&custom_title=Most+Used+Languages" alt="top languages" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=aitelaouadhayat&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=00D1FF&text_color=FFFFFF&custom_title=Hayat%27s+Most+Used+Languages">
+  <img width="52%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aitelaouadhayat&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=0097B2&text_color=24292F&custom_title=Hayat%27s+Most+Used+Languages" alt="top languages" />
 </picture>
 
 </div>
