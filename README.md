@@ -1,13 +1,15 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:FBD3E0,50:E6DAF7,100:CDE8F6&text=Hayat%20Ait%20El%20Aouad&fontColor=5B4B8A&fontSize=40&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20Benguerir%2C%20Morocco&descColor=7C6A9E&descAlignY=60&descSize=17" alt="header" />
+<img src="profile-banner.gif" alt="banner" width="440" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1200&color=8E7CC3&center=true&vCenter=true&width=640&lines=Backend+%C2%B7+Containers+%C2%B7+Real-time+systems;Building+things+and+understanding+why+they+work;1337+Coding+School+%C2%B7+UM6P+Benguerir" alt="typing" />
+# Hayat Ait El Aouad
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1200&color=8E7CC3&center=true&vCenter=true&width=640&lines=Backend+%C2%B7+Containers+%C2%B7+Real-time+systems;Building+things+and+understanding+why+they+work;1337+Coding+School+%C2%B7+Benguerir%2C+Morocco" alt="typing" />
 
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-A8C5E8?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hayataitelaouad)
-[![Email](https://img.shields.io/badge/Email-F4B6C9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL_HERE)
+[![Email](https://img.shields.io/badge/Email-F4B6C9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hayataitelaouad100@gmail.com)
 
 </div>
 
