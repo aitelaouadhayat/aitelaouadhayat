@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="profile-banner.gif" alt="banner" width="440" />
-
-# Hayat Ait El Aouad
+<img src="profile-banner.gif" alt="Hayat Ait El Aouad" width="460" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1200&color=8E7CC3&center=true&vCenter=true&width=640&lines=Backend+%C2%B7+Containers+%C2%B7+Real-time+systems;Building+things+and+understanding+why+they+work;1337+Coding+School+%C2%B7+Benguerir%2C+Morocco" alt="typing" />
 
@@ -10,6 +8,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-A8C5E8?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hayataitelaouad)
 [![Email](https://img.shields.io/badge/Email-F4B6C9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hayataitelaouad100@gmail.com)
+[![Resume](https://img.shields.io/badge/Resume-C9B6E4?style=for-the-badge&logo=readthedocs&logoColor=white)](https://github.com/aitelaouadhayat/aitelaouadhayat/blob/main/Hayat_Ait_El_Aouad_CV.pdf)
 
 </div>
 
@@ -80,7 +79,6 @@ class Hayat:
 <img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:CDE8F6,50:E6DAF7,100:FBD3E0&section=footer" alt="footer" />
 
 </div>
-
 <!--
 **aitelaouadhayat/aitelaouadhayat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
