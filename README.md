@@ -6,7 +6,7 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-A8C5E8?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hayataitelaouad)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-A8C5E8?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hayat-ait-el-aouad-392b6a191/)
 [![Email](https://img.shields.io/badge/Email-F4B6C9?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&to=hayataitelaouad100@gmail.com)
 [![Resume](https://img.shields.io/badge/Resume-C9B6E4?style=for-the-badge&logo=readthedocs&logoColor=white)](Hayat_Ait_El_Aouad_CV.pdf)
 
