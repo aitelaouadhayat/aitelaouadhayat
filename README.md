@@ -63,11 +63,10 @@ class Hayat:
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=aitelaouadhayat&show_icons=true&hide_border=true&bg_color=FFF8FB&title_color=8E7CC3&text_color=5B4B6B&icon_color=F4A6C0&ring_color=C9B6E4&custom_title=Hayat%27s+GitHub+Stats" alt="stats" />
+<img width="42%" src="https://github-readme-stats.vercel.app/api?username=aitelaouadhayat&show_icons=true&hide_border=true&bg_color=FFF8FB&title_color=8E7CC3&text_color=5B4B6B&icon_color=F4A6C0&ring_color=C9B6E4&custom_title=Hayat%27s+GitHub+Stats" alt="stats" />
+<img width="56%" src="https://github-readme-streak-stats.herokuapp.com/?user=aitelaouadhayat&hide_border=true&background=FFF8FB&ring=C9B6E4&fire=F4A6C0&currStreakLabel=8E7CC3&currStreakNum=5B4B6B&sideLabels=E58FB0&sideNums=E58FB0&dates=9A8BB0&stroke=E8D5F0" alt="streak" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=aitelaouadhayat&hide_border=true&background=FFF8FB&ring=C9B6E4&fire=F4A6C0&currStreakLabel=8E7CC3&sideLabels=5B4B6B&currStreakNum=5B4B6B&sideNums=5B4B6B&dates=9A8BB0&stroke=E8D5F0" alt="streak" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aitelaouadhayat&layout=compact&langs_count=8&hide_border=true&bg_color=FFF8FB&title_color=8E7CC3&text_color=5B4B6B&custom_title=Most+Used+Languages" alt="top languages" />
+<img width="52%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aitelaouadhayat&layout=compact&langs_count=8&hide_border=true&bg_color=FFF8FB&title_color=8E7CC3&text_color=5B4B6B&custom_title=Most+Used+Languages" alt="top languages" />
 
 </div>
 
