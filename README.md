@@ -63,10 +63,19 @@ class Hayat:
 
 <div align="center">
 
-<img width="42%" src="https://github-readme-stats.vercel.app/api?username=aitelaouadhayat&show_icons=true&hide_border=true&bg_color=FFF8FB&title_color=8E7CC3&text_color=5B4B6B&icon_color=F4A6C0&ring_color=C9B6E4&custom_title=Hayat%27s+GitHub+Stats" alt="stats" />
-<img width="56%" src="https://github-readme-streak-stats.herokuapp.com/?user=aitelaouadhayat&hide_border=true&background=FFF8FB&ring=C9B6E4&fire=F4A6C0&currStreakLabel=8E7CC3&currStreakNum=5B4B6B&sideLabels=E58FB0&sideNums=E58FB0&dates=9A8BB0&stroke=E8D5F0" alt="streak" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=aitelaouadhayat&show_icons=true&hide_border=true&bg_color=00000000&title_color=00D1FF&icon_color=00D1FF&text_color=FFFFFF&ring_color=00D1FF&custom_title=Hayat%27s+GitHub+Stats">
+  <img width="42%" src="https://github-readme-stats.vercel.app/api?username=aitelaouadhayat&show_icons=true&hide_border=true&bg_color=00000000&title_color=0097B2&icon_color=0097B2&text_color=24292F&ring_color=0097B2&custom_title=Hayat%27s+GitHub+Stats" alt="stats" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=aitelaouadhayat&hide_border=true&theme=transparent&ring=00D1FF&fire=00D1FF&currStreakNum=FFEB3B&currStreakLabel=00D1FF&sideNums=FF0080&sideLabels=FF0080&dates=4DD0E1&stroke=E0E0E0">
+  <img width="56%" src="https://github-readme-streak-stats.herokuapp.com/?user=aitelaouadhayat&hide_border=true&theme=transparent&ring=0097B2&fire=0097B2&currStreakNum=D98E00&currStreakLabel=0097B2&sideNums=FF0080&sideLabels=FF0080&dates=3D7F8C&stroke=D0D7DE" alt="streak" />
+</picture>
 
-<img width="52%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aitelaouadhayat&layout=compact&langs_count=8&hide_border=true&bg_color=FFF8FB&title_color=8E7CC3&text_color=5B4B6B&custom_title=Most+Used+Languages" alt="top languages" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=aitelaouadhayat&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=00D1FF&text_color=FFFFFF&custom_title=Most+Used+Languages">
+  <img width="52%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aitelaouadhayat&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=0097B2&text_color=24292F&custom_title=Most+Used+Languages" alt="top languages" />
+</picture>
 
 </div>
 
